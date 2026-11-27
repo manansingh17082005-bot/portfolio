@@ -28,6 +28,20 @@ h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.04em;margin:7px 0}.muted{colo
 footer{padding:28px 0;color:#777b84;font-size:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between}
 @media(max-width:760px){.navlinks{gap:12px;font-size:11px}.hero{grid-template-columns:1fr;padding:60px 0}.hero-card{min-height:210px}.monogram{font-size:75px}.grid,.skillgrid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.section-head{display:block}.contactbox{display:block}}
 @media(max-width:480px){.navlinks a:nth-child(2){display:none}.grid,.skillgrid,.steps{grid-template-columns:1fr}.contactbox .actions{margin-top:20px}}
+
+/* Portfolio hero video + brighter creative theme */
+:root{--gold:#ffb45d;--bg:#0b0c0f;--panel:#151821;--line:#30333c}
+.hero-card.hero-video-card{position:relative;overflow:hidden;padding:0;min-height:380px;isolation:isolate;border-color:#414754;background:#12151b}
+.hero-bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(1.16) contrast(1.05)}
+.hero-video-overlay{position:absolute;inset:0;z-index:-1;background:linear-gradient(115deg,rgba(7,9,13,.94),rgba(12,13,18,.68) 52%,rgba(10,10,14,.32)),linear-gradient(0deg,rgba(8,9,13,.75),transparent 70%)}
+.hero-card-content{position:relative;z-index:1;min-height:380px;padding:30px;display:flex;flex-direction:column;justify-content:space-between}
+.hero-card-content small{color:#ffc174;letter-spacing:.18em;font-size:12px}
+.hero-signature{font-size:clamp(78px,11vw,132px);font-weight:900;line-height:.86;letter-spacing:-.1em;color:#f2eee7;text-shadow:0 8px 30px #0008}
+.hero-tags{font-size:11px;letter-spacing:.16em;color:#ffbf76;margin:10px 0 0}
+.btn.primary{background:linear-gradient(115deg,#ffb45d,#ff805d);border-color:#ffb45d;color:#141419}
+.project{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}.project:hover{transform:translateY(-4px);border-color:#e7a75c;box-shadow:0 18px 45px #ff9d3a15}
+.skill{transition:border-color .2s ease,background .2s ease}.skill:hover{border-color:#d9a65f;background:#1b1b21}
+@media(max-width:760px){.hero-card.hero-video-card,.hero-card-content{min-height:270px}.hero-card-content{padding:22px}}
 </style>
 </head>
 <body>
@@ -37,7 +51,11 @@ footer{padding:28px 0;color:#777b84;font-size:12px;border-top:1px solid var(--li
 <div><div class="eyebrow">Social Media Intern • Content & Reels</div><h1>Ideas into<br><em>attention.</em></h1>
 <p class="lead">I’m Manan Singh — a B.Com student with hands-on experience supporting social media content, short-form videos, and Instagram profile presentation. I’m ready to learn, create, and contribute to a creative marketing team.</p>
 <div class="actions"><a class="btn primary" href="#work">VIEW MY WORK</a><a class="btn" href="#contact">LET’S CONNECT</a></div></div>
-<div class="hero-card"><small>CREATIVE / CONTENT / CONSISTENCY</small><div class="monogram">MS</div><div><strong>Manan Singh</strong><br><span class="muted">Noida, Uttar Pradesh, India</span></div></div>
+<div class="hero-card hero-video-card">
+<video class="hero-bg-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" src="assets/cinematic-drive-reel.mp4"></video>
+<div class="hero-video-overlay"></div>
+<div class="hero-card-content"><small>CREATIVE / CONTENT / CONSISTENCY</small><div class="hero-signature">MS</div><div><strong>Manan Singh</strong><br><span class="muted">Noida, Uttar Pradesh, India</span><p class="hero-tags">CINEMATIC · SOCIAL · AI-POWERED</p></div></div>
+</div>
 </div>
 </header>
 <main>
